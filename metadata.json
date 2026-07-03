@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gestion de Budget \u0026 Dépenses",
+  "description": "Gérez vos budgets, revenus et dépenses en toute simplicité, synchronisés directement avec Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
